@@ -1,0 +1,7 @@
+services:
+  chat-app:
+    build: .
+    container_name: real-time-chat
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
